@@ -6,7 +6,6 @@ const CATEGORIES = [
   { id: 'commercial', label: 'Commercial' },
   { id: 'personal', label: 'Personal Project' },
 ]
-
 const normalizeCategory = (project) => {
   const raw = String(project.category ?? project.type ?? '').toLowerCase()
   if (raw.includes('commercial') || raw.includes('commercial')) {
@@ -27,13 +26,13 @@ const Work = () => {
   const [activeCategory, setActiveCategory] = useState('all')
   const [activeIndex, setActiveIndex] = useState(0)
   const trackRef = useRef(null)
-
+  const [expandedProjects, setExpandedProjects] = useState({})
   const filteredProjects = useMemo(() => {
     const withCategory = projects.map((project, idx) => ({
       ...project,
       _category: normalizeCategory(project),
       _index: idx,
-      tags: Array.isArray(project.tags) ? project.tags.slice(0, 3) : [],
+      tags: Array.isArray(project.tags) ? project.tags : [],
     }))
 
     if (activeCategory === 'all') return withCategory
@@ -222,7 +221,7 @@ const Work = () => {
             <div
               ref={trackRef}
               onScroll={handleScrollSync}
-              className="flex snap-x snap-mandatory gap-6 overflow-x-auto scroll-smooth pb-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+              className="flex items-start snap-x snap-mandatory gap-6 overflow-x-auto scroll-smooth pb-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
             >
               {filteredProjects.map((project, index) => {
                 const isCommercial = project._category === 'commercial'
@@ -282,9 +281,30 @@ const Work = () => {
                         {project.title}
                       </h3>
 
-                      <p className="mt-2 line-clamp-2 text-sm leading-relaxed text-slate-400">
-                        {project.description}
-                      </p>
+                      <div className="mt-2">
+                        <p
+                          className={`text-sm leading-relaxed text-slate-400 ${expandedProjects[project.id] ? '' : 'line-clamp-2'
+                            }`}
+                        >
+                          {project.description}
+                        </p>
+
+                        {project.description?.length > 100 && (
+                          <button
+                            type="button"
+                            onClick={() =>
+                              setExpandedProjects((prev) => ({
+                                ...prev,
+                                [project.id]: !prev[project.id],
+                              }))
+                            }
+                            className="mt-2 text-xs font-semibold text-violet-400 transition-colors hover:text-violet-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-violet-400 rounded-sm"
+                            aria-expanded={!!expandedProjects[project.id]}
+                          >
+                            {expandedProjects[project.id] ? 'Read Less ↑' : 'Read More →'}
+                          </button>
+                        )}
+                      </div>
 
                       {/* Technology Tags */}
                       <div className="mt-4 flex flex-wrap gap-1.5">

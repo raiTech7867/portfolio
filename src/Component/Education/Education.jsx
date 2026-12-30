@@ -145,7 +145,7 @@ return (
                             aria-controls={panelId}
                             className="cursor-pointer border-b border-zinc-600 pb-0.5 text-xs font-medium text-zinc-300 transition hover:border-white hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-zinc-400 focus-visible:ring-offset-2 focus-visible:ring-offset-[#0b0c10]"
                           >
-                            {isExpanded ? 'Less' : 'Notes'}
+                            {isExpanded ? 'Less' : 'More'}
                           </button>
                         )}
                       </div>

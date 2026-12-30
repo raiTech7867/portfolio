@@ -43,7 +43,7 @@ const STATS = [
     id: 'tech',
     value: '15+',
     label: 'Technologies',
-    position: 'md:-right-12 md:bottom-[15%] lg:-right-1',
+    position: 'md:-right-12 md:bottom-[15%] lg:-right-14',
     delay: '1.8s',
     paths: ['m16 18 6-6-6-6', 'M8 6l-6 6 6 6', 'm14 4-4 16'],
   },

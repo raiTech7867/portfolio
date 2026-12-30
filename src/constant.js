@@ -237,21 +237,42 @@ export const education = [
 
 
 export const projects = [
+
   // ==========================================
-  // 1. SBI MUTUAL FUND – ENTERPRISE FINTECH
+  // 1. ANZ GOMONEY – INTERNATIONAL BANKING
   // ==========================================
   {
-    id: 19,
+    id: 1,
+    title: "ANZ goMoney – Mobile Banking",
+    category: "commercial",
+    description:
+      "ANZ goMoney is a comprehensive digital banking application developed by ANZ Bank New Zealand, offering a secure, seamless, and convenient mobile banking experience. It enables customers to manage personal, business, lending, and investment accounts through a unified platform. Key features include real-time balance monitoring, domestic and international fund transfers, automatic payments, transaction history, card management, and Google Pay integration. The application also provides home loan management, business banking, employee and tax payments, and KiwiSaver account monitoring. With advanced encryption, secure authentication, biometric verification, and behavioural monitoring, it prioritizes customer privacy and financial security. Overall, ANZ goMoney simplifies everyday financial management through an intuitive interface and comprehensive digital banking services.",
+    image: "https://images.openai.com/static-rsc-4/CxVb9IfIqwX1VVVa1a5b05LtphV8I5qgojYHzso1ebJGWHfOWWzhUc64xk_rM4fYPCNlZGO2yeE1DkguTFNvDPLXxzmAKu-toxAW36gjZjWuBttCY2My3mYfwwgaIKnlbOHBlExLWsPjXOnSmkwDsrvIcVQb6z-BevpRK3qX9tRZ7PwhQCrwMOUgbQ5gFuka?purpose=fullsize",
+    tags: [
+      "Kotlin",
+      "Jetpack Compose",
+      "Android SDK",
+      "MVVM",
+      "REST APIs",
+      "Clean Architecture"
+    ],
+    link: "https://play.google.com/store/apps/details?id=nz.co.anz.android.mobilebanking&hl=en_IN",
+  },
+  // ==========================================
+  // 2. SBI MUTUAL FUND – ENTERPRISE FINTECH
+  // ==========================================
+  {
+    id: 2,
     title: "SBI Mutual Fund – InvesTap Nxt",
     category: "commercial",
     description:
-      "A comprehensive Android investment application developed for SBI Funds Management Limited. Enables users to explore and invest in mutual funds, manage SIPs, track investment portfolios, set financial goals, monitor transactions, and access investment statements. Includes quick investment options, watchlists, personalized investment assistance, and seamless portfolio management.",
+      "Investap Nxt is an advanced mutual fund investment and wealth management application designed to deliver a seamless, intelligent, and personalized investment experience. It features AI-powered Smart Assist, allowing users to explore financial products, access mutual fund information, and make investments through a personalized AI assistant. The Wealth Index provides a consolidated overview of investments across mutual funds, stocks, ETFs, and bank balances. The application also offers convenient investment features, including Quick SIP with one-time OTP verification, goal-based investing with progress tracking, multiple payment options, intelligent watchlists with NAV alerts, and quick access to frequently used transactions. Additionally, users can manage their SBIMF folio details, invest in Specialised Investment Funds (SIFs), monitor transaction statuses, access tax-related statements, and track investments across multiple PAN accounts, making portfolio management more efficient, accessible, and convenient.",
     image: "https://images.unsplash.com/photo-1559526324-4b87b5e36e44?w=800",
     tags: [
       "Kotlin",
       "XML",
       "Android SDK",
-      "MVVM",
+      "MVP",
       "REST APIs",
       "Firebase"
     ],
@@ -259,31 +280,10 @@ export const projects = [
   },
 
   // ==========================================
-  // 2. LUMINOUS MPARTNER – ENTERPRISE APP
-  // ==========================================
-  {
-    id: 17,
-    title: "Luminous mPartner",
-    category: "commercial",
-    description:
-      "A business-focused Android application developed for Luminous channel partners to streamline business operations and partner engagement. Provides access to product catalogs, price lists, exclusive schemes, sales registration, digital warranty management, and performance tracking. Designed to simplify partner communication through real-time notifications, in-app search, and multilingual support.",
-    image: "https://images.openai.com/static-rsc-4/EsTKIHgm0S0UjZ42hptzSk38C6J77Nm_WXTghg_3uviwsgwkxWhLn0SnmYczYGLIAiJEbcvnjw0jR9dBM49CS_qztNAoTVntl2GVSiS6VazL571t0YwOvekgy3KLd3mn6-TT4JtP561fFvv5ED7SnJS66IBu8-NXd286pZ5-oFgofHvpZ02A-NmZQv9zlUPY?purpose=fullsize",
-    tags: [
-      "Java",
-      "XML",
-      "Android SDK",
-      "REST APIs",
-      "Firebase",
-      "Android Development"
-    ],
-    link: "https://play.google.com/store/apps/details?id=com.luminous.mpartner&hl=en_IN",
-  },
-
-  // ==========================================
   // 3. SCHOOL DIARY – SCHOOL MANAGEMENT
   // ==========================================
   {
-    id: 18,
+    id: 3,
     title: "School Diary",
     category: "commercial",
     description:
@@ -301,31 +301,35 @@ export const projects = [
   },
 
   // ==========================================
-  // 4. ANZ GOMONEY – INTERNATIONAL BANKING
+  // 4. LUMINOUS MPARTNER – ENTERPRISE APP
   // ==========================================
   {
-    id: 20,
-    title: "ANZ goMoney – Mobile Banking",
+    id: 4,
+    title: "Luminous mPartner",
     category: "commercial",
     description:
-      "A comprehensive mobile banking application developed for ANZ Bank New Zealand, enabling customers to securely manage their everyday banking activities. Features account balance monitoring, fund transfers, international payments, automatic payments, transaction history, card management, home loan tracking, and KiwiSaver portfolio management. Provides biometric authentication, real-time notifications, and secure access to banking services through an intuitive mobile experience.",
-    image: "https://images.openai.com/static-rsc-4/CxVb9IfIqwX1VVVa1a5b05LtphV8I5qgojYHzso1ebJGWHfOWWzhUc64xk_rM4fYPCNlZGO2yeE1DkguTFNvDPLXxzmAKu-toxAW36gjZjWuBttCY2My3mYfwwgaIKnlbOHBlExLWsPjXOnSmkwDsrvIcVQb6z-BevpRK3qX9tRZ7PwhQCrwMOUgbQ5gFuka?purpose=fullsize",
+      "A business-focused Android application developed for Luminous channel partners to streamline business operations and partner engagement. Provides access to product catalogs, price lists, exclusive schemes, sales registration, digital warranty management, and performance tracking. Designed to simplify partner communication through real-time notifications, in-app search, and multilingual support.",
+    image: "https://images.openai.com/static-rsc-4/EsTKIHgm0S0UjZ42hptzSk38C6J77Nm_WXTghg_3uviwsgwkxWhLn0SnmYczYGLIAiJEbcvnjw0jR9dBM49CS_qztNAoTVntl2GVSiS6VazL571t0YwOvekgy3KLd3mn6-TT4JtP561fFvv5ED7SnJS66IBu8-NXd286pZ5-oFgofHvpZ02A-NmZQv9zlUPY?purpose=fullsize",
     tags: [
-      "Kotlin",
-      "Jetpack Compose",
+      "Java",
+      "XML",
       "Android SDK",
-      "MVVM",
       "REST APIs",
-      "Clean Architecture"
+      "Firebase",
+      "Android Development"
     ],
-    link: "https://play.google.com/store/apps/details?id=nz.co.anz.android.mobilebanking&hl=en_IN",
+    link: "https://play.google.com/store/apps/details?id=com.luminous.mpartner&hl=en_IN",
   },
+
+  
+
+  
 
   // ==========================================
   // 5. BACHAT KHATA – PERSONAL FINANCE
   // ==========================================
   {
-    id: 15,
+    id: 5,
     title: "Bachat Khata – Smart Finance",
     category: "personal",
     description:
@@ -346,7 +350,7 @@ export const projects = [
   // 6. FACE RECOGNITION – AI / ML
   // ==========================================
   {
-    id: 9,
+    id: 6,
     title: "Face Recognition Authentication",
     category: "personal",
     description:
@@ -367,7 +371,7 @@ export const projects = [
   // 7. SHILPQR – QR & BARCODE
   // ==========================================
   {
-    id: 16,
+    id: 7,
     title: "ShilpQR – Custom QR Maker",
     category: "personal",
     description:
@@ -388,12 +392,12 @@ export const projects = [
   // 8. LOTTIEPOPUP – ANDROID LIBRARY
   // ==========================================
   {
-    id: 12,
+    id: 8,
     title: "LottiePopup",
     category: "personal",
     description:
       "A lightweight Android library for displaying beautiful liquid-style animated popups using Lottie animations. Designed for easy integration, smooth transitions, and modern UI experiences, helping Android developers create engaging popup interactions with minimal setup.",
-    image: "https://private-user-images.githubusercontent.com/106380471/537751957-addb3f59-fd74-4264-8f67-50ad5aa5382e.gif?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTg0NTE4NTEsIm5iZiI6MTc5ODQ1MTU1MSwicGF0aCI6Ii8xMDYzODA0NzEvNTM3NzUxOTU3LWFkZGIzZjU5LWZkNzQtNDI2NC04ZjY3LTUwYWQ1YWE1MzgyZS5naWY_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYxMjI4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MTIyOFQwOTUyMzFaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT04MzI1Y2YzYjg1NTI4MTlkN2Y4ZjRlOWNiNjdkM2M2YzIzMWU1ZTAxM2JkNDkzNTMyYThjNTg4NjI1ODc2Y2Y0JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZnaWYifQ.dDuDEfR4Iu9Wj90IZBTd5-HveNN2gr-6vv6p3otkBoU",
+    image: "https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.png?utm_source=chatgpt.com",
     tags: [
       "Android",
       "Kotlin",
@@ -408,7 +412,7 @@ export const projects = [
   // 9. BLUETOOTH CHAT – CONNECTIVITY
   // ==========================================
   {
-    id: 13,
+    id: 9,
     title: "Bluetooth Chat",
     category: "personal",
     description:
@@ -429,12 +433,12 @@ export const projects = [
   // 10. GENERATE QR APP – iOS DEVELOPMENT
   // ==========================================
   {
-    id: 14,
+    id: 10,
     title: "Generate QR App",
     category: "personal",
     description:
       "An iOS application that allows users to generate QR codes quickly and easily from text, URLs, and other information. Features a simple and intuitive interface for creating, saving, and sharing QR codes.",
-    image: "https://private-user-images.githubusercontent.com/106380471/540496559-4a4ccb0e-ec63-41f3-8c55-7951aaff017f.gif?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTg0NTE5MDIsIm5iZiI6MTc5ODQ1MTYwMiwicGF0aCI6Ii8xMDYzODA0NzEvNTQwNDk2NTU5LTRhNGNjYjBlLWVjNjMtNDFmMy04YzU1LTc5NTFhYWZmMDE3Zi5naWY_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYxMjI4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MTIyOFQwOTUzMjJaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0zOGYwN2RmNDJjNjA0ZWJkZmQ4NjgzZmViMWI3NzgyNWUzYmM5MmQ3OGJiOWMzZjhmOTRmMDZiN2M0NWU3MjRlJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZnaWYifQ.DCyZj3A3GvgdlhGOT7Uva7Sj-N6kJDGSnDy62k7AyGs",
+    image: "https://plus.unsplash.com/premium_photo-1685086785333-976367da9210?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
     tags: [
       "iOS",
       "Swift",
@@ -448,7 +452,7 @@ export const projects = [
   // 11. PRO STATUS DOWNLOADER – ANDROID UTILITY
   // ==========================================
   {
-    id: 10,
+    id: 11,
     title: "Pro Status Downloader",
     category: "personal",
     description:
@@ -465,7 +469,7 @@ export const projects = [
   },
 
   {
-    id: 21,
+    id: 12,
     title: "eNotes – REST API Service",
     category: "personal",
     description:
