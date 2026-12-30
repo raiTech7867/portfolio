@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import Tilt from 'react-parallax-tilt'
-import profileImage from '../../assets/about.png'
+import profileImage from '../../assets/aboutImg.png'
 
 const ROLES = [
   'Senior Android Developer',
@@ -23,7 +23,7 @@ const STATS = [
     id: 'projects',
     value: '10+',
     label: 'Apps & Projects',
-    position: 'md:-left-12 md:bottom-[15%] lg:-left-15',
+    position: 'md:-left-12 md:bottom-[15%] lg:-left-[60px]',
     delay: '1.2s',
     paths: ['m9 12 2 2 4-4'],
     circle: { cx: 12, cy: 12, r: 9 },
@@ -84,16 +84,19 @@ const StatIcon = ({ stat }) => (
   </svg>
 )
 
+
 export function ProfileOrbitShowcase() {
   return (
-   <div className="relative mx-auto flex w-full max-w-[580px] flex-col items-center py-6 md:py-10">
+    <div className="relative mx-auto flex w-full max-w-[580px] flex-col items-center justify-center py-6 md:py-10">
+
+      {/* Background Glow */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute h-[360px] w-[360px] rounded-full bg-gradient-to-tr from-violet-600/20 via-fuchsia-500/10 to-indigo-500/20 blur-3xl sm:h-[420px] sm:w-[420px]"
+        className="pointer-events-none absolute left-1/2 top-1/2 h-[420px] w-[420px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-gradient-to-tr from-violet-600/20 via-fuchsia-500/10 to-indigo-500/20 blur-3xl"
       />
 
       {/* Center Portrait */}
-      <div className="relative z-10 flex flex-col items-center">
+      <div className="relative z-10 mx-auto flex w-full justify-center">
         <Tilt
           tiltMaxAngleX={7}
           tiltMaxAngleY={7}
@@ -102,48 +105,42 @@ export function ProfileOrbitShowcase() {
           transitionSpeed={900}
           gyroscope={false}
         >
-          
-<div className="relative mx-auto h-64 w-64 sm:h-72 sm:w-72 lg:h-80 lg:w-80">
+          <div className="relative h-64 w-64 sm:h-72 sm:w-72 lg:h-80 lg:w-80">
 
-  {/* Background Glow */}
-  <div className="absolute inset-0 rounded-full bg-gradient-to-tr from-violet-600 via-purple-500 to-indigo-500 opacity-30 blur-2xl" />
+            {/* Background Glow */}
+            <div className="absolute inset-0 rounded-full bg-gradient-to-tr from-violet-600 via-purple-500 to-indigo-500 opacity-30 blur-2xl" />
 
-  {/* Gradient Border */}
-  <div className="absolute inset-0 rounded-full bg-gradient-to-br from-violet-400 via-purple-600 to-indigo-500 p-[3px] shadow-[0_0_35px_rgba(139,92,246,0.25)]">
+            {/* Gradient Border */}
+            <div className="absolute inset-0 rounded-full bg-gradient-to-br from-violet-400 via-purple-600 to-indigo-500 p-[3px] shadow-[0_0_35px_rgba(139,92,246,0.25)]">
 
-    {/* Image Background */}
-    <div className="h-full w-full overflow-hidden rounded-full border-4 border-[#0b0c10] bg-gradient-to-br from-[#24203b] to-[#111827]">
-
-      <img
-        src={profileImage}
-        alt="Rahul Kumar - Senior Android Developer"
-        loading="eager"
-        fetchPriority="high"
-        decoding="async"
-        className="h-full w-full rounded-full object-cover object-center transition-transform duration-500 hover:scale-105"
-      />
-
-    </div>
-  </div>
-
-</div>
-
+              <div className="h-full w-full overflow-hidden rounded-full border-4 border-[#0b0c10] bg-gradient-to-br from-[#24203b] to-[#111827]">
+                <img
+                  src={profileImage}
+                  alt="Rahul Kumar - Senior Android Developer"
+                  loading="eager"
+                  fetchPriority="high"
+                  decoding="async"
+                  className="block h-full w-full rounded-full object-cover object-[center_12%]"
+                />
+              </div>
+            </div>
+          </div>
         </Tilt>
       </div>
 
       {/* Desktop Floating Stats */}
-      <div className="hidden md:block">
+      <div className="pointer-events-none absolute inset-0 z-20 hidden md:block">
         {STATS.map((stat) => (
           <div
             key={stat.id}
             style={{ animationDelay: stat.delay }}
-            className={`orbit-float group absolute z-20 ${stat.position} flex items-center gap-3 rounded-2xl border border-white/12 bg-[#12121d]/90 px-4 py-3 shadow-[0_14px_34px_-12px_rgba(0,0,0,0.75)] backdrop-blur-xl transition-all duration-300 hover:-translate-y-1 hover:border-violet-400/55 hover:shadow-[0_16px_38px_-10px_rgba(139,92,246,0.4)]`}
+            className={`orbit-float group absolute z-20 ${stat.position} flex items-center gap-3 rounded-2xl border border-white/12 bg-[#12121d]/90 px-4 py-3 shadow-[0_14px_34px_-12px_rgba(0,0,0,0.75)] backdrop-blur-xl transition-all duration-300 hover:-translate-y-1 hover:border-violet-400/55`}
           >
-            <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-violet-400/25 bg-violet-500/15 transition-colors group-hover:bg-violet-500/25">
+            <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-violet-400/25 bg-violet-500/15">
               <StatIcon stat={stat} />
             </div>
             <div className="leading-tight">
-              <div className="text-lg font-bold tracking-tight text-white tabular-nums">
+              <div className="text-lg font-bold text-white">
                 {stat.value}
               </div>
               <div className="text-[11px] font-medium text-gray-400">
@@ -159,13 +156,13 @@ export function ProfileOrbitShowcase() {
         {STATS.map((stat) => (
           <div
             key={stat.id}
-            className="flex items-center gap-3 rounded-2xl border border-white/10 bg-[#12121d]/90 p-3.5 backdrop-blur-md"
+            className="flex items-center gap-3 rounded-2xl border border-white/10 bg-[#12121d]/90 p-3.5"
           >
             <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-violet-400/25 bg-violet-500/15">
               <StatIcon stat={stat} />
             </div>
             <div className="leading-tight">
-              <div className="text-base font-bold text-white tabular-nums">
+              <div className="text-base font-bold text-white">
                 {stat.value}
               </div>
               <div className="text-[11px] text-gray-400">
@@ -178,6 +175,7 @@ export function ProfileOrbitShowcase() {
     </div>
   )
 }
+
 
 const About = () => {
   const [roleIndex, setRoleIndex] = useState(0)
@@ -297,27 +295,27 @@ const About = () => {
               </p>
             </div>
 
-           {/* Core Technologies */}
-<div className="mt-6">
-  <p className="mb-3 text-center text-[11px] font-semibold uppercase tracking-[0.18em] text-gray-400 lg:text-left">
-    Android Tech Stack
-  </p>
+            {/* Core Technologies */}
+            <div className="mt-6">
+              <p className="mb-3 text-center text-[11px] font-semibold uppercase tracking-[0.18em] text-gray-400 lg:text-left">
+                Android Tech Stack
+              </p>
 
-  <div className="flex flex-wrap justify-center gap-2 lg:justify-start">
-    {SKILLS.map((skill) => (
-      <div
-        key={skill.name}
-        className="group flex items-center gap-1.5 rounded-lg border border-white/10 bg-white/[0.03] px-3 py-1.5 text-xs transition-all duration-300 hover:border-violet-400/50 hover:bg-violet-500/10"
-      >
-        <span className="h-1 w-1 rounded-full bg-violet-400" />
+              <div className="flex flex-wrap justify-center gap-2 lg:justify-start">
+                {SKILLS.map((skill) => (
+                  <div
+                    key={skill.name}
+                    className="group flex items-center gap-1.5 rounded-lg border border-white/10 bg-white/[0.03] px-3 py-1.5 text-xs transition-all duration-300 hover:border-violet-400/50 hover:bg-violet-500/10"
+                  >
+                    <span className="h-1 w-1 rounded-full bg-violet-400" />
 
-        <span className="font-medium text-gray-200">
-          {skill.name}
-        </span>
-      </div>
-    ))}
-  </div>
-</div>
+                    <span className="font-medium text-gray-200">
+                      {skill.name}
+                    </span>
+                  </div>
+                ))}
+              </div>
+            </div>
 
             {/* CTA Buttons */}
             <div className="mt-10 flex flex-wrap items-center justify-center gap-4 lg:justify-start">
@@ -358,7 +356,7 @@ const About = () => {
           </div>
 
           {/* Right Column: Profile Showcase */}
-          <div className="order-1 lg:order-2 lg:col-span-5">
+          <div className="order-1 flex w-full items-center justify-center lg:order-2 lg:col-span-5">
             <ProfileOrbitShowcase />
           </div>
 
